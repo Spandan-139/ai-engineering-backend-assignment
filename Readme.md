@@ -23,7 +23,7 @@ This project implements:
 # 📂 Project Structure
 
 ```
-tredence/
+root/
 │
 ├── __init__.py
 ├── main.py                  # FastAPI app + API endpoints
@@ -50,7 +50,7 @@ pip install fastapi uvicorn pydantic
 
 ### **2. Start the FastAPI server**
 
-From the project root (`D:\Tredence`):
+From the project root:
 
 ```bash
 uvicorn tredence.main:app --reload
