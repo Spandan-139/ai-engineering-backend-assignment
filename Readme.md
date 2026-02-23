@@ -1,6 +1,9 @@
-# 📘 Workflow Engine – AI Engineering Assignment
+# Workflow Engine (FastAPI)
 
-A minimal workflow/agent engine built using **FastAPI**, designed as part of the Tredence AI Engineering Internship backend assignment.
+A lightweight **graph-based workflow engine** for **data/ML/LLM pipelines**, built with FastAPI.
+Supports **branching**, **looping**, **shared mutable state**, and **pluggable tools/nodes**.
+
+> Built as a take-home exercise originally; generalized and maintained as a portfolio project.
 
 This project implements:
 
