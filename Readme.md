@@ -21,7 +21,7 @@ Supports **branching**, **looping**, **shared mutable state**, and **pluggable t
 
 ```
 workflow-engine-fastapi/
-├── tredence/
+├── workflow_engine/
 │   ├── __init__.py
 │   ├── main.py                # FastAPI app + API endpoints
 │   ├── registry.py            # Tool + Node registry decorators
@@ -45,7 +45,7 @@ pip install fastapi uvicorn pydantic
 
 ### 2) Start server
 ```bash
-uvicorn tredence.main:app --reload
+uvicorn workflow_engine.main:app --reload
 ```
 
 ### 3) Open Swagger
